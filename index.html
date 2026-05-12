@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>AnswerOS — Solve anything</title>
+<meta name="description" content="A sleek AI answer engine landing page with search, chat, problem cards, and trust-focused design." />
+<style>
+:root{--bg:#07111f;--panel:#0c1728;--panel2:#101c31;--text:#eaf2ff;--muted:#97a9c7;--accent:#6ee7ff;--accent2:#9b8cff;--line:rgba(255,255,255,.09);--shadow:0 20px 60px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html,body{margin:0;height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at top,#14294b 0%,var(--bg) 40%,#050a13 100%);color:var(--text)}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:0 auto;padding:24px}.nav{display:flex;justify-content:space-between;align-items:center;padding:8px 0 28px}.brand{display:flex;gap:12px;align-items:center;font-weight:700}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 0 35px rgba(110,231,255,.35)}.navlinks{display:flex;gap:18px;color:var(--muted);font-size:14px}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding:28px 0 22px}.eyebrow{display:inline-flex;gap:10px;align-items:center;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);color:#cfe7ff;font-size:13px}.dot{width:8px;height:8px;border-radius:99px;background:#38f5a8;box-shadow:0 0 16px #38f5a8}.hero h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:18px 0 14px;letter-spacing:-.04em}.hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:58ch}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{padding:14px 18px;border-radius:14px;border:1px solid var(--line);font-weight:600}.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04111f;border:none}.btn.secondary{background:rgba(255,255,255,.04)}.search{margin-top:24px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:var(--shadow)}.searchbar{display:flex;gap:10px}.searchbar input{flex:1;background:transparent;border:none;outline:none;color:var(--text);font-size:16px}.chiprow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.chip{padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-size:13px;color:#d8e5ff}.panel{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:26px;padding:20px;box-shadow:var(--shadow)}.assistant{min-height:420px;display:flex;flex-direction:column;gap:14px}.msg{padding:14px 15px;border-radius:16px;max-width:92%;line-height:1.55}.msg.user{align-self:flex-end;background:#173058;border:1px solid rgba(110,231,255,.18)}.msg.bot{background:rgba(255,255,255,.05);border:1px solid var(--line)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0}.card{padding:18px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid var(--line)}.card h3{margin:10px 0 8px}.card p{color:var(--muted);line-height:1.6}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:18px 0 34px}.metric{padding:16px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid var(--line)}.metric strong{display:block;font-size:28px}.section{padding:8px 0 36px}.section h2{font-size:28px;margin:0 0 14px}.faq{display:grid;gap:12px}.qa{padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line)}.footer{padding:30px 0 10px;color:var(--muted);font-size:14px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width: 960px){.hero,.cards,.metrics,.grid2{grid-template-columns:1fr}.navlinks{display:none}.hero h1{font-size:46px}.assistant{min-height:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <div class="brand"><div class="logo"></div><div>AnswerOS</div></div>
+    <div class="navlinks"><a href="#answers">Answers</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
+  </div>
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Ask anything. Solve faster. Learn deeper.</div>
+      <h1>Your all-in-one website for answers, solutions, and next steps.</h1>
+      <p>AnswerOS is a premium AI-style experience built to turn questions into clear actions. Search problems, get instant guidance, and keep the interface calm, fast, and easy to trust.</p>
+      <div class="cta">
+        <a class="btn primary" href="#answers">Start asking</a>
+        <a class="btn secondary" href="#how">See how it works</a>
+      </div>
+      <div class="search">
+        <div class="searchbar">
+          <input value="How do I fix this problem?" aria-label="Search" />
+          <a class="btn primary" href="#answers">Ask</a>
+        </div>
+        <div class="chiprow">
+          <div class="chip">Research</div><div class="chip">Debug</div><div class="chip">Write</div><div class="chip">Plan</div><div class="chip">Decide</div>
+        </div>
+      </div>
+    </div>
+    <div class="panel assistant" id="answers">
+      <div class="msg bot"><strong>Answer:</strong> Describe the problem in one sentence. I’ll break it into steps, give the simplest fix first, then suggest better options if needed.</div>
+      <div class="msg user">My website feels too slow.</div>
+      <div class="msg bot">Start with images, fonts, and scripts. Compress media, lazy-load below the fold, and remove anything that does not help a user finish a task.</div>
+      <div class="msg bot">Then measure load time, improve the biggest bottleneck, and retest. Small changes often create the biggest wins.</div>
+      <div class="msg user">What should I do next?</div>
+      <div class="msg bot">Make one change, verify the result, and keep the improvement that helps users most.</div>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <div class="metric"><strong>24/7</strong><span>instant responses</span></div>
+    <div class="metric"><strong>1 tap</strong><span>to get started</span></div>
+    <div class="metric"><strong>Clear</strong><span>simple explanations</span></div>
+    <div class="metric"><strong>Fast</strong><span>minimal friction</span></div>
+  </section>
+
+  <section class="section" id="how">
+    <h2>Built for clarity</h2>
+    <div class="cards">
+      <div class="card"><h3>Ask</h3><p>Type a question in plain language and keep the interaction natural.</p></div>
+      <div class="card"><h3>Diagnose</h3><p>Surface the likely cause, the fastest fix, and the smart next move.</p></div>
+      <div class="card"><h3>Act</h3><p>Turn answers into decisions, tasks, or a full action plan.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <h2>Why this works</h2>
+    <div class="grid2 faq">
+      <div class="qa"><strong>Benefit-first hero.</strong> The headline leads with what the visitor gets, not just what the product is.</div>
+      <div class="qa"><strong>Focused calls to action.</strong> The page keeps attention on one main path: ask and receive an answer.</div>
+      <div class="qa"><strong>Chat-style trust.</strong> The sample conversation makes the product feel immediate and useful.</div>
+      <div class="qa"><strong>Clean visual hierarchy.</strong> Dark contrast, soft glow, and roomy spacing keep it premium and readable.</div>
+    </div>
+  </section>
+
+  <div class="footer">AnswerOS — a polished concept site for problem solving, guidance, and general-purpose answers.</div>
+</div>
+</body>
+</html>
